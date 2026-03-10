@@ -1,5 +1,5 @@
 <?php
-$host = "localhost";
+$host = "mysql";
 $user = "root";
 $pass = "root";
 $db = "taskmanager";
